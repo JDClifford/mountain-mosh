@@ -35,23 +35,17 @@ a{color:#F2EDE3}a:hover{color:#FF5A1F}
 <path d="M0,150 L110,114 L200,138 L300,96 L380,126 L470,84 L560,132 L660,102 L740,138 L850,90 L950,132 L1040,108 L1140,144 L1230,102 L1340,132 L1440,114 L1440,240 L0,240 Z" fill="url(#hatchA)" opacity="0.55" stroke="#F2EDE3" stroke-width="1.2"/>
 <path d="M0,192 L130,162 L240,186 L360,150 L470,180 L600,156 L720,192 L830,165 L960,189 L1080,159 L1200,186 L1320,168 L1440,186 L1440,240 L0,240 Z" fill="#0B0B0A" stroke="{{accent}}" stroke-width="3"/>
 </svg>
-<div style="position: relative; box-sizing: border-box; width: 100%; max-width: 1200px; margin: -24px auto 0; padding: 0 24px 64px">
+<div style="position: relative; box-sizing: border-box; width: 100%; max-width: 1200px; margin: -24px auto 0; padding: 0 24px 80px; display: flex; flex-wrap: wrap; gap: 48px 64px; align-items: flex-end">
+<div style="flex: 1 1 480px">
 <p style="margin: 0 0 16px; font-size: 13px; text-transform: uppercase; letter-spacing: 0.16em; color: {{accent}}">A radio show on WART FM</p>
-<h1 style="margin: 0; max-width: 760px; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(44px, 6.5vw, 88px); line-height: 0.95; text-transform: uppercase; letter-spacing: 0.01em">Hardcore and everything it touched</h1>
-<p style="margin: 20px 0 0; max-width: 520px; font-size: 17px; color: #C9C3B6">Hardcore first, plus the punk, emo, indie and metal around it.</p>
+<h1 style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: clamp(44px, 6.5vw, 88px); line-height: 0.95; text-transform: uppercase; letter-spacing: 0.01em">Hardcore first.<br><span style="color: {{accent}}">Not hardcore only.</span></h1>
+<p style="margin: 20px 0 0; max-width: 520px; font-size: 17px; color: #C9C3B6">Some weeks are all hardcore. Some weeks wander off into punk, metal, emo or indie. It depends on the week.</p>
 <div style="margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px">
 <a href="https://www.wartfm.org" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; background: {{accent}}; color: #0B0B0A; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; text-decoration: none">Listen live</a>
 <span style="font-size: 14px; text-transform: uppercase; letter-spacing: 0.1em; color: #A8A295">Next broadcast: <span style="color: #F2EDE3">[Day &amp; time TBD]</span></span>
 </div>
 </div>
-</section>
-
-<section id="sound" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 48px">
 <div style="flex: 1 1 380px">
-<h2 style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: 64px; line-height: 1; text-transform: uppercase">Hardcore first.<br><span style="color: {{accent}}">Not hardcore only.</span></h2>
-</div>
-<div style="flex: 1 1 420px">
-<p style="margin: 0 0 16px; font-size: 18px; color: #C9C3B6">Some weeks are all hardcore. Some weeks wander off into punk, metal, emo or indie. It depends on the week.</p>
 <p style="margin: 0 0 12px; font-size: 13px; text-transform: uppercase; letter-spacing: 0.14em; color: {{accent}}">The core</p>
 <ul aria-label="Core genres" style="margin: 0 0 24px; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 12px">
 <sc-for list="{{core}}" as="g" hint-placeholder-count="5">
@@ -64,6 +58,7 @@ a{color:#F2EDE3}a:hover{color:#FF5A1F}
 <li style="padding: 8px 16px; border: 2px solid #F2EDE3; font-size: 14px; text-transform: uppercase; letter-spacing: 0.08em">{{g}}</li>
 </sc-for>
 </ul>
+</div>
 </div>
 </section>
 
