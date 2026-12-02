@@ -13,6 +13,7 @@
 <style>
 body{margin:0;background:#0B0B0A}
 a{color:#F2EDE3}a:hover{color:#FF5A1F}
+@media (max-width:640px){.release-grid{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -24px;padding:0 24px 8px;scroll-padding:0 24px}.release-grid>article{flex:0 0 78%;scroll-snap-align:start}.swipe-hint{display:block!important}}
 </style>
 <style>html{scroll-behavior:smooth}</style>
 <script>
@@ -96,8 +97,9 @@ window.addEventListener('load',fitArt);window.addEventListener('resize',fitArt);
 <div style="display: flex; flex-wrap: wrap; gap: 16px 48px; align-items: flex-end; justify-content: space-between; margin-bottom: 40px">
 <h2 style="margin: 0; font-family: 'Anton', sans-serif; font-weight: 400; font-size: 64px; line-height: 1; text-transform: uppercase">New in hardcore</h2>
 <p style="margin: 0; max-width: 420px; font-size: 15px; color: #A8A295">Notable recent hardcore records. Strictly the core, no orbit.</p>
+<p class="swipe-hint" style="display: none; margin: 0; font-size: 12px; text-transform: uppercase; letter-spacing: 0.14em; color: #FF5A1F">Swipe →</p>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px">
+<div class="release-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px">
 
 <article style="display: flex; flex-direction: column; gap: 8px; padding: 24px; border: 2px solid #F2EDE3">
 <div class="art-crop" style="position: relative; aspect-ratio: 1 / 1; margin-bottom: 12px; overflow: hidden; background: #1A1A18"><iframe title="Album art via Spotify" src="https://open.spotify.com/embed/album/7HWDlCAh3dwKvIMjGY5Rf3?utm_source=generator&theme=0" width="300" height="152" frameborder="0" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" style="position: absolute; left: 0; top: 0; border: 0; transform-origin: 0 0"></iframe></div>
